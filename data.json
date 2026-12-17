@@ -1,346 +1,238 @@
 [
   {
-    "CODIGO": "AZR-864",
+    "CODIGO": "BSW-827",
+    "VENTANA_HORARIA": "De 07:00 a 11:00"
+  },
+  {
+    "CODIGO": "AZJ-747",
+    "VENTANA_HORARIA": "De 07:00 a 11:00"
+  },
+  {
+    "CODIGO": "AZI-755",
+    "VENTANA_HORARIA": "De 07:00 a 11:00"
+  },
+  {
+    "CODIGO": "BVV-910",
+    "VENTANA_HORARIA": "De 07:00 a 11:00"
+  },
+  {
+    "CODIGO": "BYR-876",
+    "VENTANA_HORARIA": "De 07:00 a 11:00"
+  },
+  {
+    "CODIGO": "ANY-766",
+    "VENTANA_HORARIA": "De 07:00 a 11:00"
+  },
+  {
+    "CODIGO": "ANY-765",
+    "VENTANA_HORARIA": "De 07:00 a 11:00"
+  },
+  {
+    "CODIGO": "ANX-931",
+    "VENTANA_HORARIA": "De 07:00 a 11:00"
+  },
+  {
+    "CODIGO": "ANX-903",
+    "VENTANA_HORARIA": "De 07:00 a 11:00"
+  },
+  {
+    "CODIGO": "BWX-796",
+    "VENTANA_HORARIA": "De 07:00 a 11:00"
+  },
+  {
+    "CODIGO": "BSS-722",
+    "VENTANA_HORARIA": "De 07:00 a 11:00"
+  },
+  {
+    "CODIGO": "CBF-818",
+    "VENTANA_HORARIA": "De 07:00 a 11:00"
+  },
+  {
+    "CODIGO": "CFN-883",
+    "VENTANA_HORARIA": "De 07:00 a 11:00"
+  },
+  {
+    "CODIGO": "CFJ-762",
+    "VENTANA_HORARIA": "De 07:00 a 11:00"
+  },
+  {
+    "CODIGO": "CKE-873",
+    "VENTANA_HORARIA": "De 07:00 a 11:00"
+  },
+  {
+    "CODIGO": "CKL-910",
+    "VENTANA_HORARIA": "De 07:00 a 11:00"
+  },
+  {
+    "CODIGO": "CNT-933",
+    "VENTANA_HORARIA": "De 07:00 a 11:00"
+  },
+  {
+    "CODIGO": "CFU-836",
+    "VENTANA_HORARIA": "De 07:00 a 11:00"
+  },
+  {
+    "CODIGO": "CFX-798",
+    "VENTANA_HORARIA": "De 07:00 a 11:00"
+  },
+  {
+    "CODIGO": "CLC-723",
+    "VENTANA_HORARIA": "De 07:00 a 11:00"
+  },
+  {
+    "CODIGO": "AJU-887",
     "VENTANA_HORARIA": "De 11:00 a 14:00"
   },
   {
-    "CODIGO": "ALI-847",
+    "CODIGO": "BLR-788",
     "VENTANA_HORARIA": "De 11:00 a 14:00"
   },
   {
-    "CODIGO": "AVL-734",
-    "VENTANA_HORARIA": "De 11:00 a 14:00"
-  },
-  {
-    "CODIGO": "AZA-785",
-    "VENTANA_HORARIA": "De 11:00 a 14:00"
-  },
-  {
-    "CODIGO": "BHT-928",
-    "VENTANA_HORARIA": "De 11:00 a 14:00"
-  },
-  {
-    "CODIGO": "ARD-820",
-    "VENTANA_HORARIA": "De 11:00 a 14:00"
-  },
-  {
-    "CODIGO": "AWG-746",
-    "VENTANA_HORARIA": "De 11:00 a 14:00"
-  },
-  {
-    "CODIGO": "CPV-925",
+    "CODIGO": "AFM-938",
     "VENTANA_HORARIA": "De 11:00 a 14:00"
   },
   {
     "CODIGO": "CCB-731",
-    "VENTANA_HORARIA": "De 14:00 a 17:00"
+    "VENTANA_HORARIA": "Revisar asignaci�n"
   },
   {
-    "CODIGO": "BYK-743",
-    "VENTANA_HORARIA": "De 14:00 a 17:00"
-  },
-  {
-    "CODIGO": "AWK-728",
-    "VENTANA_HORARIA": "De 07:00 a 11:00"
-  },
-  {
-    "CODIGO": "CBX-845",
-    "VENTANA_HORARIA": "De 07:00 a 11:00"
-  },
-  {
-    "CODIGO": "AZO-903",
-    "VENTANA_HORARIA": "De 07:00 a 11:00"
-  },
-  {
-    "CODIGO": "CBW-946",
-    "VENTANA_HORARIA": "De 07:00 a 11:00"
-  },
-  {
-    "CODIGO": "AWI-787",
-    "VENTANA_HORARIA": "De 07:00 a 11:00"
-  },
-  {
-    "CODIGO": "AXV-938",
-    "VENTANA_HORARIA": "De 07:00 a 11:00"
-  },
-  {
-    "CODIGO": "AWH-902",
+    "CODIGO": "ARJ-843",
     "VENTANA_HORARIA": "De 11:00 a 14:00"
   },
   {
-    "CODIGO": "BMK-713",
-    "VENTANA_HORARIA": "De 07:00 a 11:00"
+    "CODIGO": "AAM-855",
+    "VENTANA_HORARIA": "De 11:00 a 14:00"
   },
   {
-    "CODIGO": "F7Y-821",
+    "CODIGO": "AVK-930",
+    "VENTANA_HORARIA": "De 11:00 a 14:00"
+  },
+  {
+    "CODIGO": "BMB-816",
+    "VENTANA_HORARIA": "De 11:00 a 14:00"
+  },
+  {
+    "CODIGO": "CAA-851",
+    "VENTANA_HORARIA": "De 11:00 a 14:00"
+  },
+  {
+    "CODIGO": "BUB-711",
+    "VENTANA_HORARIA": "De 14:00 a 17:00"
+  },
+  {
+    "CODIGO": "BZG-930",
+    "VENTANA_HORARIA": "De 14:00 a 17:00"
+  },
+  {
+    "CODIGO": "AYE-825",
+    "VENTANA_HORARIA": "De 11:00 a 14:00"
+  },
+  {
+    "CODIGO": "D7K-758",
     "VENTANA_HORARIA": "De 20:00 a 23:00"
   },
   {
-    "CODIGO": "CCR-863",
+    "CODIGO": "CEO-841",
+    "VENTANA_HORARIA": "De 11:00 a 14:00"
+  },
+  {
+    "CODIGO": "AXE-945",
+    "VENTANA_HORARIA": "De 14:00 a 17:00"
+  },
+  {
+    "CODIGO": "D2H-825",
+    "VENTANA_HORARIA": "De 14:00 a 17:00"
+  },
+  {
+    "CODIGO": "AYB-870",
+    "VENTANA_HORARIA": "De 14:00 a 17:00"
+  },
+  {
+    "CODIGO": "B1T-885",
+    "VENTANA_HORARIA": "De 14:00 a 17:00"
+  },
+  {
+    "CODIGO": "F5J-719",
+    "VENTANA_HORARIA": "De 17:00 a 19:00"
+  },
+  {
+    "CODIGO": "BNN-744",
+    "VENTANA_HORARIA": "De 17:00 a 19:00"
+  },
+  {
+    "CODIGO": "BDT-769",
+    "VENTANA_HORARIA": "De 17:00 a 19:00"
+  },
+  {
+    "CODIGO": "CHP-915",
+    "VENTANA_HORARIA": "De 14:00 a 17:00"
+  },
+  {
+    "CODIGO": "CHP-919",
+    "VENTANA_HORARIA": "De 14:00 a 17:00"
+  },
+  {
+    "CODIGO": "AVT-791",
+    "VENTANA_HORARIA": "De 14:00 a 17:00"
+  },
+  {
+    "CODIGO": "CFH-784",
     "VENTANA_HORARIA": "De 20:00 a 23:00"
   },
   {
-    "CODIGO": "ANJ-896",
-    "VENTANA_HORARIA": "De 20:00 a 23:00"
+    "CODIGO": "CLJ-807",
+    "VENTANA_HORARIA": "De 17:00 a 19:00"
   },
   {
-    "CODIGO": "AXE-920",
-    "VENTANA_HORARIA": "De 20:00 a 23:00"
+    "CODIGO": "CLK-832",
+    "VENTANA_HORARIA": "De 17:00 a 19:00"
   },
   {
-    "CODIGO": "AWO-848",
+    "CODIGO": "CMW-901",
+    "VENTANA_HORARIA": "De 17:00 a 19:00"
+  },
+  {
+    "CODIGO": "B9C-744",
+    "VENTANA_HORARIA": "De 17:00 a 19:00"
+  },
+  {
+    "CODIGO": "BPC-922",
+    "VENTANA_HORARIA": "De 17:00 a 19:00"
+  },
+  {
+    "CODIGO": "AVJ-856",
+    "VENTANA_HORARIA": "De 17:00 a 19:00"
+  },
+  {
+    "CODIGO": "BHV-907",
+    "VENTANA_HORARIA": "De 14:00 a 17:00"
+  },
+  {
+    "CODIGO": "CJC-759",
     "VENTANA_HORARIA": "De 11:00 a 14:00"
   },
   {
-    "CODIGO": "AZG-843",
+    "CODIGO": "D6L-860",
     "VENTANA_HORARIA": "De 11:00 a 14:00"
   },
   {
-    "CODIGO": "ANG-776",
+    "CODIGO": "CHX-826",
     "VENTANA_HORARIA": "De 11:00 a 14:00"
   },
   {
-    "CODIGO": "CEA-700",
+    "CODIGO": "AYF-847",
     "VENTANA_HORARIA": "De 11:00 a 14:00"
   },
   {
-    "CODIGO": "BVW-758",
+    "CODIGO": "AWI-882",
     "VENTANA_HORARIA": "De 11:00 a 14:00"
   },
   {
-    "CODIGO": "BVV-931",
+    "CODIGO": "BZX-783",
     "VENTANA_HORARIA": "De 11:00 a 14:00"
   },
   {
-    "CODIGO": "CEN-947",
-    "VENTANA_HORARIA": "De 17:00 a 19:00"
-  },
-  {
-    "CODIGO": "CSA-728",
-    "VENTANA_HORARIA": "De 17:00 a 19:00"
-  },
-  {
-    "CODIGO": "F0F-712",
-    "VENTANA_HORARIA": "De 17:00 a 19:00"
-  },
-  {
-    "CODIGO": "BMP-734",
+    "CODIGO": "CMD-930",
     "VENTANA_HORARIA": "De 11:00 a 14:00"
-  },
-  {
-    "CODIGO": "BAP-949",
-    "VENTANA_HORARIA": "De 11:00 a 14:00"
-  },
-  {
-    "CODIGO": "ANL-861",
-    "VENTANA_HORARIA": "De 11:00 a 14:00"
-  },
-  {
-    "CODIGO": "BUO-700",
-    "VENTANA_HORARIA": "De 07:00 a 11:00"
-  },
-  {
-    "CODIGO": "BYA-848",
-    "VENTANA_HORARIA": "De 07:00 a 11:00"
-  },
-  {
-    "CODIGO": "BAF-705",
-    "VENTANA_HORARIA": "De 07:00 a 11:00"
-  },
-  {
-    "CODIGO": "AND-737",
-    "VENTANA_HORARIA": "De 07:00 a 11:00"
-  },
-  {
-    "CODIGO": "ANC-835",
-    "VENTANA_HORARIA": "De 07:00 a 11:00"
-  },
-  {
-    "CODIGO": "CAS-836",
-    "VENTANA_HORARIA": "De 07:00 a 11:00"
-  },
-  {
-    "CODIGO": "CBK-930",
-    "VENTANA_HORARIA": "De 07:00 a 11:00"
-  },
-  {
-    "CODIGO": "BTC-791",
-    "VENTANA_HORARIA": "De 07:00 a 11:00"
-  },
-  {
-    "CODIGO": "CFF-769",
-    "VENTANA_HORARIA": "De 07:00 a 11:00"
-  },
-  {
-    "CODIGO": "BPF-912",
-    "VENTANA_HORARIA": "De 07:00 a 11:00"
-  },
-  {
-    "CODIGO": "CLV-796",
-    "VENTANA_HORARIA": "De 07:00 a 11:00"
-  },
-  {
-    "CODIGO": "AKR-909",
-    "VENTANA_HORARIA": "De 07:00 a 11:00"
-  },
-  {
-    "CODIGO": "ASV-870",
-    "VENTANA_HORARIA": "De 14:00 a 17:00"
-  },
-  {
-    "CODIGO": "CFC-753",
-    "VENTANA_HORARIA": "De 14:00 a 17:00"
-  },
-  {
-    "CODIGO": "BCF-874",
-    "VENTANA_HORARIA": "De 14:00 a 17:00"
-  },
-  {
-    "CODIGO": "CHK-718",
-    "VENTANA_HORARIA": "De 14:00 a 17:00"
-  },
-  {
-    "CODIGO": "AUP-926",
-    "VENTANA_HORARIA": "De 17:00 a 19:00"
-  },
-  {
-    "CODIGO": "F7A-917",
-    "VENTANA_HORARIA": "De 14:00 a 17:00"
-  },
-  {
-    "CODIGO": "BAY-790",
-    "VENTANA_HORARIA": "De 17:00 a 19:00"
-  },
-  {
-    "CODIGO": "ANO-853",
-    "VENTANA_HORARIA": "De 17:00 a 19:00"
-  },
-  {
-    "CODIGO": "BNZ-857",
-    "VENTANA_HORARIA": "De 17:00 a 19:00"
-  },
-  {
-    "CODIGO": "CAA-763",
-    "VENTANA_HORARIA": "De 17:00 a 19:00"
-  },
-  {
-    "CODIGO": "BYC-781",
-    "VENTANA_HORARIA": "De 17:00 a 19:00"
-  },
-  {
-    "CODIGO": "BYD-817",
-    "VENTANA_HORARIA": "De 17:00 a 19:00"
-  },
-  {
-    "CODIGO": "VDV-806",
-    "VENTANA_HORARIA": "De 17:00 a 19:00"
-  },
-  {
-    "CODIGO": "BZI-828",
-    "VENTANA_HORARIA": "De 17:00 a 19:00"
-  },
-  {
-    "CODIGO": "VDV-808",
-    "VENTANA_HORARIA": "De 17:00 a 19:00"
-  },
-  {
-    "CODIGO": "BYC-902",
-    "VENTANA_HORARIA": "De 17:00 a 19:00"
-  },
-  {
-    "CODIGO": "BKR-867",
-    "VENTANA_HORARIA": "De 07:00 a 11:00"
-  },
-  {
-    "CODIGO": "BKR-936",
-    "VENTANA_HORARIA": "De 07:00 a 11:00"
-  },
-  {
-    "CODIGO": "BVW-931",
-    "VENTANA_HORARIA": "De 07:00 a 11:00"
-  },
-  {
-    "CODIGO": "CLH-741",
-    "VENTANA_HORARIA": "De 07:00 a 11:00"
-  },
-  {
-    "CODIGO": "BRV-916",
-    "VENTANA_HORARIA": "De 07:00 a 11:00"
-  },
-  {
-    "CODIGO": "CPA-887",
-    "VENTANA_HORARIA": "De 07:00 a 11:00"
-  },
-  {
-    "CODIGO": "BRV-867",
-    "VENTANA_HORARIA": "De 07:00 a 11:00"
-  },
-  {
-    "CODIGO": "CBB-733",
-    "VENTANA_HORARIA": "De 14:00 a 17:00"
-  },
-  {
-    "CODIGO": "CKS-830",
-    "VENTANA_HORARIA": "De 14:00 a 17:00"
-  },
-  {
-    "CODIGO": "BVY-938",
-    "VENTANA_HORARIA": "De 14:00 a 17:00"
-  },
-  {
-    "CODIGO": "CKR-917",
-    "VENTANA_HORARIA": "De 20:00 a 23:00"
-  },
-  {
-    "CODIGO": "CMP-904",
-    "VENTANA_HORARIA": "De 20:00 a 23:00"
-  },
-  {
-    "CODIGO": "CLA-892",
-    "VENTANA_HORARIA": "De 20:00 a 23:00"
-  },
-  {
-    "CODIGO": "BVY-833",
-    "VENTANA_HORARIA": "De 20:00 a 23:00"
-  },
-  {
-    "CODIGO": "ABB-778",
-    "VENTANA_HORARIA": "De 14:00 a 17:00"
-  },
-  {
-    "CODIGO": "CMP-938",
-    "VENTANA_HORARIA": "De 14:00 a 17:00"
-  },
-  {
-    "CODIGO": "CAX-919",
-    "VENTANA_HORARIA": "De 07:00 a 11:00"
-  },
-  {
-    "CODIGO": "ANY-904",
-    "VENTANA_HORARIA": "De 07:00 a 11:00"
-  },
-  {
-    "CODIGO": "BSR-861",
-    "VENTANA_HORARIA": "De 07:00 a 11:00"
-  },
-  {
-    "CODIGO": "BRL-922",
-    "VENTANA_HORARIA": "De 07:00 a 11:00"
-  },
-  {
-    "CODIGO": "BRK-791",
-    "VENTANA_HORARIA": "De 07:00 a 11:00"
-  },
-  {
-    "CODIGO": "BUF-835",
-    "VENTANA_HORARIA": "De 07:00 a 11:00"
-  },
-  {
-    "CODIGO": "ANX-777",
-    "VENTANA_HORARIA": "De 07:00 a 11:00"
-  },
-  {
-    "CODIGO": "BWD-772",
-    "VENTANA_HORARIA": "De 07:00 a 11:00"
   }
 ]
